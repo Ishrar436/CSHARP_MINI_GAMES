@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hp\\OneDrive\\Desktop\\Lectures\\C# (OOP2)\\PingPong\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5FAA9A-69E5-4E8F-9078-40058867077D}|PingPong\\PingPong.csproj|c:\\users\\hp\\onedrive\\desktop\\lectures\\c# (oop2)\\pingpong\\pingpong\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5FAA9A-69E5-4E8F-9078-40058867077D}|PingPong\\PingPong.csproj|solutionrelative:pingpong\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5FAA9A-69E5-4E8F-9078-40058867077D}|PingPong\\PingPong.csproj|C:\\Users\\Hp\\OneDrive\\Desktop\\Lectures\\C# (OOP2)\\PingPong\\pingpong\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6B5FAA9A-69E5-4E8F-9078-40058867077D}|PingPong\\PingPong.csproj|solutionrelative:pingpong\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Lectures\\C# (OOP2)\\PingPong\\PingPong\\Form1.cs",
+              "RelativeDocumentMoniker": "PingPong\\Form1.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Lectures\\C# (OOP2)\\PingPong\\PingPong\\Form1.cs",
+              "RelativeToolTip": "PingPong\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T09:28:45.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Lectures\\C# (OOP2)\\PingPong\\PingPong\\Form1.cs",
+              "RelativeDocumentMoniker": "PingPong\\Form1.cs",
+              "ToolTip": "C:\\Users\\abrar\\OneDrive\\Desktop\\Lectures\\C# (OOP2)\\PingPong\\PingPong\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\abrar\\OneDrive\\Desktop\\Lectures\\C# (OOP2)\\PingPong\\PingPong\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T09:20:27.111Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

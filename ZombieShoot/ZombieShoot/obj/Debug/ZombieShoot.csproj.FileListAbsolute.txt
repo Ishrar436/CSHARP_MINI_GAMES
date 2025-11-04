@@ -1,0 +1,12 @@
+C:\Users\abrar\source\repos\ZombieShoot\ZombieShoot\bin\Debug\ZombieShoot.exe.config
+C:\Users\abrar\source\repos\ZombieShoot\ZombieShoot\bin\Debug\ZombieShoot.exe
+C:\Users\abrar\source\repos\ZombieShoot\ZombieShoot\bin\Debug\ZombieShoot.pdb
+C:\Users\abrar\source\repos\ZombieShoot\ZombieShoot\obj\Debug\ZombieShoot.csproj.AssemblyReference.cache
+C:\Users\abrar\source\repos\ZombieShoot\ZombieShoot\obj\Debug\ZombieShoot.Form1.resources
+C:\Users\abrar\source\repos\ZombieShoot\ZombieShoot\obj\Debug\ZombieShoot.Properties.Resources.resources
+C:\Users\abrar\source\repos\ZombieShoot\ZombieShoot\obj\Debug\ZombieShoot.csproj.GenerateResource.cache
+C:\Users\abrar\source\repos\ZombieShoot\ZombieShoot\obj\Debug\ZombieShoot.csproj.CoreCompileInputs.cache
+C:\Users\abrar\source\repos\ZombieShoot\ZombieShoot\obj\Debug\ZombieShoot.exe
+C:\Users\abrar\source\repos\ZombieShoot\ZombieShoot\obj\Debug\ZombieShoot.pdb
+C:\Users\abrar\source\repos\ZombieShoot\ZombieShoot\obj\Debug\Interop.WMPLib.dll
+C:\Users\abrar\source\repos\ZombieShoot\ZombieShoot\obj\Debug\ZombieShoot.csproj.ResolveComReference.cache
